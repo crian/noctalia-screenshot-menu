@@ -1,0 +1,3 @@
+# German strings are only for local testing. Published sources ship en.json and
+# get other locales from Noctalia Translate.
+**/translations/de.json

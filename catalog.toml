@@ -1,0 +1,11 @@
+[[plugin]]
+id = "crian/screenshot-menu"
+name = "Screenshot Menu"
+version = "1.0.0"
+author = "crian"
+license = "MIT"
+icon = "screenshot"
+description = "Screenshot chooser panel: region, region with annotation, monitor, window, freeze and annotate."
+plugin_api = 43
+tags = ["panel", "utility"]
+dependencies = ["noctalia", "sleep"]
