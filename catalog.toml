@@ -1,7 +1,7 @@
 [[plugin]]
 id = "crian/screenshot-menu"
 name = "Screenshot Menu"
-version = "1.0.0"
+version = "1.1.0"
 author = "crian"
 license = "MIT"
 icon = "screenshot"
