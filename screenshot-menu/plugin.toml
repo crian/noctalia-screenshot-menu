@@ -66,4 +66,4 @@ placement = "floating"
 position = "center"
 open_near_click = false
 keyboard_focus = "exclusive"
-capture_keys = ["Up", "Down", "Left", "Right", "Return", "Enter", "Tab", "Backtab", "Shift+Tab", "Space"]
+capture_keys = ["Up", "Down", "Left", "Right", "Return", "Enter", "Tab", "Backtab", "Shift+Tab", "Space", "minus", "equal", "plus", "Shift+plus", "KP_Add", "KP_Subtract"]
